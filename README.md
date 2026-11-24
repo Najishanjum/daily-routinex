@@ -17,7 +17,7 @@ This project is built with:
 - React
 - shadcn-ui
 - Tailwind CSS
-
+supabase
 still working and in development phase right no 
 
 maintain the daily activities and 
