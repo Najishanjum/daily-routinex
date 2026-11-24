@@ -7,7 +7,7 @@ Changes made via Lovable will be committed automatically to this repo.
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-
+see yaaaaa
 ## What technologies are used for this project?
 
 This project is built with:
